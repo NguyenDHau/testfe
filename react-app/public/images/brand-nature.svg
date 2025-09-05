@@ -1,0 +1,22 @@
+<svg width="150" height="150" viewBox="0 0 150 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <g opacity="1">
+    <!-- Tree -->
+    <circle cx="75" cy="55" r="18" fill="#4A9B8E"/>
+    <rect x="71" y="55" width="8" height="20" fill="#8B4513"/>
+    
+    <!-- Leaves -->
+    <circle cx="65" cy="50" r="8" fill="#4A9B8E"/>
+    <circle cx="85" cy="50" r="8" fill="#4A9B8E"/>
+    <circle cx="75" cy="40" r="10" fill="#4A9B8E"/>
+    
+    <!-- Ground -->
+    <ellipse cx="75" cy="75" rx="25" ry="3" fill="#8B7355"/>
+    
+    <!-- Grass -->
+    <path d="M50 75 L52 70 L54 75 M60 75 L62 68 L64 75 M90 75 L92 69 L94 75 M100 75 L102 71 L104 75" stroke="#4A9B8E" stroke-width="1"/>
+    
+    <!-- Text -->
+    <text x="75" y="100" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#4A9B8E">NATURE</text>
+    <text x="75" y="115" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#4A9B8E">PURE WILDERNESS</text>
+  </g>
+</svg>

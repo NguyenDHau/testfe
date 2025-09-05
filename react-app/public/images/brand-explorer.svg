@@ -1,0 +1,21 @@
+<svg width="150" height="150" viewBox="0 0 150 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <g opacity="1">
+    <!-- Mountain silhouette -->
+    <path d="M20 90 L40 50 L60 70 L75 40 L90 65 L110 45 L130 90 Z" fill="#54B0C7"/>
+    
+    <!-- Sun -->
+    <circle cx="110" cy="55" r="8" fill="#FFA944"/>
+    <path d="M110 42 L110 48 M118 47 L114 51 M125 55 L119 55 M118 63 L114 59 M110 68 L110 62 M102 63 L106 59 M95 55 L101 55 M102 47 L106 51" stroke="#FFA944" stroke-width="1"/>
+    
+    <!-- Trees -->
+    <path d="M45 85 L50 75 L55 85 Z" fill="#4A9B8E"/>
+    <rect x="48" y="85" width="4" height="8" fill="#8B4513"/>
+    
+    <path d="M85 88 L90 78 L95 88 Z" fill="#4A9B8E"/>
+    <rect x="88" y="88" width="4" height="8" fill="#8B4513"/>
+    
+    <!-- Text -->
+    <text x="75" y="115" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#54B0C7">EXPLORER</text>
+    <text x="75" y="128" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#54B0C7">DISCOVER MORE</text>
+  </g>
+</svg>

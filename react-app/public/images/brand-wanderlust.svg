@@ -1,0 +1,20 @@
+<svg width="150" height="150" viewBox="0 0 150 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <g opacity="1">
+    <!-- Globe/Earth -->
+    <circle cx="75" cy="65" r="22" stroke="#54B0C7" stroke-width="2" fill="none"/>
+    
+    <!-- Continents -->
+    <path d="M60 55 Q70 50 80 55 Q85 60 80 65 Q70 70 60 65 Z" fill="#1CA8CB"/>
+    <path d="M65 70 Q75 75 85 70 Q90 75 85 80 Q75 85 65 80 Z" fill="#54B0C7"/>
+    
+    <!-- Airplane path -->
+    <path d="M50 45 Q75 35 100 45" stroke="#1CA8CB" stroke-width="2" fill="none" stroke-dasharray="3,3"/>
+    
+    <!-- Airplane -->
+    <path d="M95 42 L100 45 L95 48 L97 45 Z" fill="#1CA8CB"/>
+    
+    <!-- Text -->
+    <text x="75" y="105" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#54B0C7">Wanderlust</text>
+    <text x="75" y="118" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#54B0C7">TRAVEL DREAMS</text>
+  </g>
+</svg>

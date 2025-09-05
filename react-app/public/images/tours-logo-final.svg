@@ -1,0 +1,39 @@
+<svg width="197" height="56" viewBox="0 0 197 56" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background with rounded corners -->
+  <rect width="197" height="56" rx="28" fill="url(#gradient)"/>
+  
+  <!-- Globe/World Icon based on your image -->
+  <g transform="translate(20, 14)">
+    <!-- Main globe circle -->
+    <circle cx="14" cy="14" r="12" fill="none" stroke="#FFFFFF" stroke-width="1.5"/>
+    
+    <!-- Continents - recreating the organic shapes from your SVG -->
+    <path d="M6 8C8 6 12 7 14 9C16 11 18 14 16 18C14 20 10 19 8 17C6 15 4 12 6 8Z" fill="#FFFFFF"/>
+    <path d="M2 20C4 18 8 19 10 21C12 23 14 26 12 28C10 30 6 29 4 27C2 25 0 22 2 20Z" fill="#FFFFFF"/>
+    <path d="M20 10C22 8 26 9 28 11C30 13 28 16 26 14C24 12 22 12 20 10Z" fill="#FFFFFF"/>
+    <path d="M18 22C20 20 24 21 26 23C28 25 26 28 24 26C22 24 20 24 18 22Z" fill="#FFFFFF"/>
+    
+    <!-- Additional continent details -->
+    <path d="M8 4C10 2 14 3 16 5C18 7 16 10 14 8C12 6 10 6 8 4Z" fill="#FFFFFF"/>
+    <path d="M4 12C6 10 10 11 12 13C14 15 12 18 10 16C8 14 6 14 4 12Z" fill="#FFFFFF"/>
+    
+    <!-- Flight path/orbit - dashed circle -->
+    <circle cx="14" cy="14" r="16" fill="none" stroke="#FFFFFF" stroke-width="1" stroke-dasharray="3,2" opacity="0.8"/>
+    
+    <!-- Airplane on the orbit -->
+    <g transform="translate(28, 6) rotate(30)">
+      <path d="M0 0L4 -1L6 0L4 1L6 2L4 3L0 2L-1 3L-2 2L-1 1L-2 0L-1 -1L0 0Z" fill="#FFFFFF"/>
+    </g>
+  </g>
+  
+  <!-- Tours Text -->
+  <text x="120" y="38" font-family="Inter, sans-serif" font-weight="800" font-size="26" fill="#FFFFFF" text-anchor="start">Tours</text>
+  
+  <!-- Gradient Definition -->
+  <defs>
+    <linearGradient id="gradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#2DD4BF;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#06B6D4;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+</svg>

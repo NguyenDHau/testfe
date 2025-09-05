@@ -1,0 +1,18 @@
+<svg width="150" height="150" viewBox="0 0 150 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <g opacity="1">
+    <!-- Mountain peaks -->
+    <path d="M30 100 L50 60 L70 80 L90 50 L110 70 L120 100 Z" fill="#54B0C7"/>
+    <path d="M20 110 L40 80 L60 90 L80 65 L100 85 L130 110 Z" fill="#1CA8CB"/>
+    
+    <!-- Trees -->
+    <circle cx="40" cy="105" r="8" fill="#4A9B8E"/>
+    <rect x="38" y="105" width="4" height="12" fill="#8B4513"/>
+    
+    <circle cx="100" cy="108" r="6" fill="#4A9B8E"/>
+    <rect x="98" y="108" width="4" height="10" fill="#8B4513"/>
+    
+    <!-- Text -->
+    <text x="75" y="130" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#54B0C7">MOUNTAIN</text>
+    <text x="75" y="142" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#54B0C7">ADVENTURE</text>
+  </g>
+</svg>

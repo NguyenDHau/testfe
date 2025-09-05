@@ -1,0 +1,22 @@
+<svg width="150" height="150" viewBox="0 0 150 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <g opacity="1">
+    <!-- Road/Path -->
+    <path d="M30 90 Q75 70 120 90" stroke="#54B0C7" stroke-width="4" fill="none"/>
+    <path d="M35 88 Q75 68 115 88" stroke="white" stroke-width="1" fill="none" stroke-dasharray="5,5"/>
+    
+    <!-- Car/Vehicle -->
+    <rect x="70" y="82" width="12" height="6" rx="2" fill="#1CA8CB"/>
+    <circle cx="73" cy="90" r="2" fill="#333"/>
+    <circle cx="79" cy="90" r="2" fill="#333"/>
+    
+    <!-- Mountains in background -->
+    <path d="M20 70 L35 50 L50 60 L65 45 L80 55 L95 40 L110 50 L130 70" fill="#54B0C7" opacity="0.3"/>
+    
+    <!-- Sun -->
+    <circle cx="100" cy="45" r="6" fill="#FFA944"/>
+    
+    <!-- Text -->
+    <text x="75" y="115" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#54B0C7">JOURNEY</text>
+    <text x="75" y="128" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#54B0C7">ENDLESS ROADS</text>
+  </g>
+</svg>
