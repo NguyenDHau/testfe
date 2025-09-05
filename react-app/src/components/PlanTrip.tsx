@@ -12,7 +12,7 @@ const PlanTrip: React.FC = () => {
           {/* Image 1 - Large left */}
           <div className="absolute left-0 top-0 w-[312px] h-[630px]">
             <img
-              src="/images/destination-1-4cafde.jpg"
+              src="/images/about-1-1-56586a.jpg"
               alt="About 1"
               className="w-full h-full object-cover"
               style={{ borderRadius: "156px 156px 0px 156px" }}
@@ -22,7 +22,7 @@ const PlanTrip: React.FC = () => {
           {/* Image 2 - Top right */}
           <div className="absolute left-[336px] top-0 w-[312px] h-[315px]">
             <img
-              src="/images/destination-2-1186de.jpg"
+              src="/images/gallery-1-2-56586a.jpg"
               alt="About 2"
               className="w-full h-full object-cover"
               style={{ borderRadius: "156px 156px 156px 0px" }}
@@ -30,9 +30,9 @@ const PlanTrip: React.FC = () => {
           </div>
 
           {/* Image 3 - Bottom right */}
-          <div className="absolute left-[336px] top-[335px] w-[312px] h-[315px]">
+          <div className="absolute left-[336px] top-[315px] w-[312px] h-[315px]">
             <img
-              src="/images/destination-thailand-1a1bb6.jpg"
+              src="/images/gallery-1-3-56586a.jpg"
               alt="About 3"
               className="w-full h-full object-cover"
               style={{ borderRadius: "156px 0px 156px 156px" }}
@@ -143,16 +143,16 @@ const PlanTrip: React.FC = () => {
         </div>
 
         {/* Right side - Person with luggage image */}
-        <div className="absolute right-[100px] top-[50px] w-[400px] h-[500px] z-10">
+        <div className="absolute right-[100px] top-[50px] w-[217px] h-[546px] z-10">
           <img
-            src="/images/destination-thailand-1a1bb6.jpg"
+            src="/images/about-slide-img-56586a.png"
             alt="Travel person with luggage"
-            className="w-full h-full object-cover rounded-[24px]"
+            className="w-full h-full object-contain"
           />
         </div>
 
         {/* Background Circle behind person */}
-        <div className="absolute right-[50px] top-[100px] w-[396px] h-[396px] bg-light-blue rounded-full z-0"></div>
+        <div className="absolute right-[30px] top-[150px] w-[300px] h-[300px] bg-light-blue rounded-full z-0"></div>
 
         {/* Statistics Circles */}
       </div>

@@ -49,135 +49,157 @@ const PopularDestinations: React.FC = () => {
       tours: "22 Listing",
       width: "277px",
       height: "408px",
-      position: { x: 1067, y: 114 },
+      position: { x: 1100, y: 114 },
       zIndex: 1,
     },
   ];
 
   return (
     <section className="pt-20 pb-20 bg-white">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div
+        className="mx-auto px-4 sm:px-6 lg:px-8"
+        style={{ maxWidth: "none" }}
+      >
         {/* Section Header */}
         <div className="text-center mb-16">
           <p
-            className="font-montez mb-4"
+            className="font-montez mb-4 flex items-center justify-center"
             style={{
               fontSize: "40px",
               lineHeight: "40px",
               fontWeight: "400",
-              color: "#FF7D1A",
+              color: "#113D48",
+              width: "199.26px",
+              height: "40px",
+              margin: "0 auto 16px auto",
             }}
           >
-            Popular Destinations
+            Top Destination
           </p>
           <h2
-            className="font-manrope font-bold mb-6"
+            className="font-manrope font-bold mb-6 flex items-center justify-center"
             style={{
               fontSize: "48px",
+              lineHeight: "64px",
+              fontWeight: "700",
               color: "#113D48",
+              width: "464.13px",
+              height: "65px",
+              margin: "0 auto 24px auto",
             }}
           >
-            Most Popular Destinations
+            Popular Destination
           </h2>
         </div>
 
         {/* Destinations Container - Figma Layout */}
         <div
-          className="relative mx-auto"
+          className="relative mx-auto flex justify-center"
           style={{
-            width: "1344px",
-            height: "636px",
             marginBottom: "80px",
+            width: "100%",
+            overflowX: "auto",
+            overflowY: "visible",
           }}
         >
-          {destinations.map((destination) => (
-            <div
-              key={destination.id}
-              className="absolute group cursor-pointer"
-              style={{
-                left: `${destination.position.x}px`,
-                top: `${destination.position.y}px`,
-                width: destination.width,
-                height: destination.height,
-                zIndex: destination.zIndex,
-              }}
-            >
-              {/* Image Container */}
+          <div
+            className="relative"
+            style={{
+              width: "1377px",
+              height: "636px",
+              minWidth: "1377px",
+              margin: "0 auto",
+            }}
+          >
+            {destinations.map((destination) => (
               <div
-                className="relative overflow-hidden group-hover:scale-105 transition-transform duration-300 shadow-lg"
+                key={destination.id}
+                className="absolute group cursor-pointer"
                 style={{
-                  width: "100%",
-                  height: "100%",
-                  borderRadius: "24px",
+                  left: `${destination.position.x}px`,
+                  top: `${destination.position.y}px`,
+                  width: destination.width,
+                  height: destination.height,
+                  zIndex: destination.zIndex,
                 }}
               >
+                {/* Image Container */}
                 <div
-                  className="w-full h-full bg-cover bg-center bg-no-repeat"
+                  className="relative overflow-hidden group-hover:scale-105 transition-transform duration-300 shadow-lg"
                   style={{
-                    backgroundImage: `url(${destination.image})`,
+                    width: "100%",
+                    height: "100%",
                     borderRadius: "24px",
                   }}
                 >
-                  {/* Gradient Overlay */}
                   <div
-                    className="absolute inset-0"
+                    className="w-full h-full bg-cover bg-center bg-no-repeat"
                     style={{
-                      background:
-                        "linear-gradient(180deg, rgba(255, 255, 255, 0) 0%, rgba(0, 0, 0, 0.3) 90%)",
+                      backgroundImage: `url(${destination.image})`,
                       borderRadius: "24px",
                     }}
-                  />
+                  >
+                    {/* Gradient Overlay */}
+                    <div
+                      className="absolute inset-0"
+                      style={{
+                        background:
+                          "linear-gradient(180deg, rgba(255, 255, 255, 0) 0%, rgba(0, 0, 0, 0.3) 90%)",
+                        borderRadius: "24px",
+                      }}
+                    />
 
-                  {/* Content Overlay */}
-                  <div className="absolute bottom-0 left-0 right-0 p-8 text-white">
-                    <h3
-                      className="font-manrope font-semibold mb-2"
-                      style={{
-                        fontSize: "24px",
-                        lineHeight: "1.417em",
-                      }}
-                    >
-                      {destination.name}
-                    </h3>
-                    <p
-                      className="font-inter mb-4"
-                      style={{
-                        fontSize: "16px",
-                        lineHeight: "1.625em",
-                      }}
-                    >
-                      {destination.tours}
-                    </p>
-
-                    {/* View All Button */}
-                    <button
-                      className="border border-white rounded-full px-6 py-2 font-inter font-normal hover:bg-white hover:text-black transition-colors inline-flex items-center space-x-2"
-                      style={{
-                        fontSize: "16px",
-                        lineHeight: "1.625em",
-                        textTransform: "capitalize",
-                      }}
-                    >
-                      <span>View All</span>
-                      <svg
-                        className="w-4 h-4"
-                        fill="none"
-                        stroke="currentColor"
-                        viewBox="0 0 24 24"
+                    {/* Content Overlay */}
+                    <div className="absolute bottom-0 left-0 right-0 p-8 text-white">
+                      <h3
+                        className="font-manrope font-semibold mb-2"
+                        style={{
+                          fontSize: "24px",
+                          lineHeight: "1.417em",
+                        }}
                       >
-                        <path
-                          strokeLinecap="round"
-                          strokeLinejoin="round"
-                          strokeWidth={1}
-                          d="M9 5l7 7-7 7"
-                        />
-                      </svg>
-                    </button>
+                        {destination.name}
+                      </h3>
+                      <p
+                        className="font-inter mb-4"
+                        style={{
+                          fontSize: "16px",
+                          lineHeight: "1.625em",
+                        }}
+                      >
+                        {destination.tours}
+                      </p>
+
+                      {/* View All Button */}
+                      <button
+                        className="border border-white rounded-full px-6 py-2 font-inter font-normal hover:bg-white hover:text-black transition-colors inline-flex items-center space-x-2"
+                        style={{
+                          fontSize: "16px",
+                          lineHeight: "1.625em",
+                          textTransform: "capitalize",
+                        }}
+                      >
+                        <span>View All</span>
+                        <svg
+                          className="w-4 h-4"
+                          fill="none"
+                          stroke="currentColor"
+                          viewBox="0 0 24 24"
+                        >
+                          <path
+                            strokeLinecap="round"
+                            strokeLinejoin="round"
+                            strokeWidth={1}
+                            d="M9 5l7 7-7 7"
+                          />
+                        </svg>
+                      </button>
+                    </div>
                   </div>
                 </div>
               </div>
-            </div>
-          ))}
+            ))}
+          </div>
         </div>
       </div>
     </section>

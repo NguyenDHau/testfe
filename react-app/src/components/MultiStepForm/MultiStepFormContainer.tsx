@@ -1,12 +1,17 @@
-import React from 'react';
-import { useDispatch, useSelector } from 'react-redux';
-import { RootState } from '../../store';
-import { nextStep, previousStep, resetForm, submitForm } from '../../store/formSlice';
-import ProgressBar from './ProgressBar';
-import Step1PersonalInfo from './Step1PersonalInfo';
-import Step2ContactInfo from './Step2ContactInfo';
-import Step3Preferences from './Step3Preferences';
-import PDFPreview from './PDFPreview';
+import React from "react";
+import { useDispatch, useSelector } from "react-redux";
+import { RootState } from "../../store";
+import {
+  nextStep,
+  previousStep,
+  resetForm,
+  submitForm,
+} from "../../store/formSlice";
+import ProgressBar from "./ProgressBar";
+import Step1PersonalInfo from "./Step1PersonalInfo";
+import Step2ContactInfo from "./Step2ContactInfo";
+import Step3Preferences from "./Step3Preferences";
+import PDFPreview from "./PDFPreview";
 
 const MultiStepFormContainer: React.FC = () => {
   const dispatch = useDispatch();
@@ -25,7 +30,11 @@ const MultiStepFormContainer: React.FC = () => {
   };
 
   const handleReset = () => {
-    if (window.confirm('Are you sure you want to reset the entire form? All data will be lost.')) {
+    if (
+      window.confirm(
+        "Are you sure you want to reset the entire form? All data will be lost."
+      )
+    ) {
       dispatch(resetForm());
     }
   };
@@ -33,9 +42,9 @@ const MultiStepFormContainer: React.FC = () => {
   const handleSubmit = () => {
     if (stepValidation.every(Boolean)) {
       dispatch(submitForm());
-      alert('Form submitted successfully! You can now download the PDF.');
+      alert("Form submitted successfully! You can now download the PDF.");
     } else {
-      alert('Please complete all steps before submitting.');
+      alert("Please complete all steps before submitting.");
     }
   };
 
@@ -57,11 +66,13 @@ const MultiStepFormContainer: React.FC = () => {
   const allStepsValid = stepValidation.every(Boolean);
 
   return (
-    <div className="min-h-screen bg-gray-50 py-8">
-      <div className="max-w-7xl mx-auto px-4">
+    <div className="min-h-screen bg-gray-50 py-8 pr-4 lg:pr-64">
+      <div className="max-w-6xl mx-auto px-4">
         {/* Header */}
-        <div className="text-center mb-8">
-          <h1 className="text-4xl font-bold text-gray-900 mb-2">Multi-Step Form</h1>
+        <div className="text-center mb-8 pt-4">
+          <h1 className="text-4xl font-bold text-gray-900 mb-2">
+            Multi-Step Form
+          </h1>
           <p className="text-lg text-gray-600">
             Complete all steps to submit your information
           </p>
@@ -85,8 +96,8 @@ const MultiStepFormContainer: React.FC = () => {
                   disabled={currentStep === 1}
                   className={`px-6 py-2 rounded-lg font-medium transition-colors ${
                     currentStep === 1
-                      ? 'bg-gray-300 text-gray-500 cursor-not-allowed'
-                      : 'bg-gray-600 text-white hover:bg-gray-700'
+                      ? "bg-gray-300 text-gray-500 cursor-not-allowed"
+                      : "bg-gray-600 text-white hover:bg-gray-700"
                   }`}
                 >
                   Previous
@@ -107,8 +118,8 @@ const MultiStepFormContainer: React.FC = () => {
                     disabled={!canProceed}
                     className={`px-6 py-2 rounded-lg font-medium transition-colors ${
                       canProceed
-                        ? 'bg-blue-600 text-white hover:bg-blue-700'
-                        : 'bg-gray-300 text-gray-500 cursor-not-allowed'
+                        ? "bg-blue-600 text-white hover:bg-blue-700"
+                        : "bg-gray-300 text-gray-500 cursor-not-allowed"
                     }`}
                   >
                     Continue
@@ -119,11 +130,11 @@ const MultiStepFormContainer: React.FC = () => {
                     disabled={!allStepsValid || isSubmitted}
                     className={`px-8 py-2 rounded-lg font-medium transition-colors ${
                       allStepsValid && !isSubmitted
-                        ? 'bg-green-600 text-white hover:bg-green-700'
-                        : 'bg-gray-300 text-gray-500 cursor-not-allowed'
+                        ? "bg-green-600 text-white hover:bg-green-700"
+                        : "bg-gray-300 text-gray-500 cursor-not-allowed"
                     }`}
                   >
-                    {isSubmitted ? 'Submitted' : 'Submit Form'}
+                    {isSubmitted ? "Submitted" : "Submit Form"}
                   </button>
                 )}
               </div>
@@ -131,39 +142,46 @@ const MultiStepFormContainer: React.FC = () => {
 
             {/* Validation Summary */}
             <div className="p-4 bg-white rounded-lg shadow-lg">
-              <h3 className="text-lg font-semibold text-gray-800 mb-3">Form Status</h3>
+              <h3 className="text-lg font-semibold text-gray-800 mb-3">
+                Form Status
+              </h3>
               <div className="space-y-2">
-                {['Personal Info', 'Contact Info', 'Preferences'].map((stepName, index) => (
-                  <div key={index} className="flex items-center justify-between">
-                    <span className="text-sm text-gray-600">{stepName}</span>
-                    <div className="flex items-center space-x-2">
-                      <div
-                        className={`w-3 h-3 rounded-full ${
-                          stepValidation[index]
-                            ? 'bg-green-500'
+                {["Personal Info", "Contact Info", "Preferences"].map(
+                  (stepName, index) => (
+                    <div
+                      key={index}
+                      className="flex items-center justify-between"
+                    >
+                      <span className="text-sm text-gray-600">{stepName}</span>
+                      <div className="flex items-center space-x-2">
+                        <div
+                          className={`w-3 h-3 rounded-full ${
+                            stepValidation[index]
+                              ? "bg-green-500"
+                              : index === currentStep - 1
+                              ? "bg-yellow-500"
+                              : "bg-gray-300"
+                          }`}
+                        ></div>
+                        <span
+                          className={`text-sm font-medium ${
+                            stepValidation[index]
+                              ? "text-green-600"
+                              : index === currentStep - 1
+                              ? "text-yellow-600"
+                              : "text-gray-500"
+                          }`}
+                        >
+                          {stepValidation[index]
+                            ? "Complete"
                             : index === currentStep - 1
-                            ? 'bg-yellow-500'
-                            : 'bg-gray-300'
-                        }`}
-                      ></div>
-                      <span
-                        className={`text-sm font-medium ${
-                          stepValidation[index]
-                            ? 'text-green-600'
-                            : index === currentStep - 1
-                            ? 'text-yellow-600'
-                            : 'text-gray-500'
-                        }`}
-                      >
-                        {stepValidation[index]
-                          ? 'Complete'
-                          : index === currentStep - 1
-                          ? 'In Progress'
-                          : 'Pending'}
-                      </span>
+                            ? "In Progress"
+                            : "Pending"}
+                        </span>
+                      </div>
                     </div>
-                  </div>
-                ))}
+                  )
+                )}
               </div>
             </div>
           </div>
@@ -192,9 +210,12 @@ const MultiStepFormContainer: React.FC = () => {
                 />
               </svg>
               <div>
-                <h3 className="text-lg font-semibold text-green-800">Form Submitted Successfully!</h3>
+                <h3 className="text-lg font-semibold text-green-800">
+                  Form Submitted Successfully!
+                </h3>
                 <p className="text-green-700">
-                  Your information has been saved. You can download the PDF preview using the button above.
+                  Your information has been saved. You can download the PDF
+                  preview using the button above.
                 </p>
               </div>
             </div>

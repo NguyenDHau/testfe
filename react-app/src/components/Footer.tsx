@@ -78,7 +78,7 @@ const Footer: React.FC = () => {
 
           {/* Subscribe Button */}
           <button className="bg-dark text-white rounded-[48px] flex items-center justify-center ml-4 px-8 hover:bg-opacity-90 transition-colors">
-            <span className="font-inter text-[16px] uppercase mr-2">
+            <span className="font-inter text-[16px] uppercase mr-2 whitespace-nowrap">
               Subscribe Now
             </span>
             <div className="w-6 h-6 flex items-center justify-center">
